@@ -8,4 +8,5 @@
 ;; Volume / brightness change pop-up window
 (include "./infoisland/infoisland.yuck")
 
+;; Clipboard
 (include "./coolboard/coolboard.yuck")

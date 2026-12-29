@@ -4,5 +4,5 @@
 #--- wl-paste script ---#
 #-----------------------#
 
-cliphist store
+cliphist -max-items 10 store
 ~/.config/eww/coolboard/scripts/update.sh

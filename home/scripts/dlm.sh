@@ -11,5 +11,6 @@ else
 	yt-dlp --cookies $COOKIES \
 		--extract-audio --audio-format mp3 \
 		--audio-quality 0 --no-keep-video \
+		--output "%(title)s.%(ext)s" \
 		$URL
 fi

@@ -35,6 +35,7 @@ tooltip {
 #workspaces button {
 	min-width: 30px;
 	border: 0px;
+	transition: all 0.5s;
 }
 #workspaces button.active {
 	font-weight: bold;
@@ -55,6 +56,7 @@ tooltip {
 	box-shadow: inherit;
 	text-shadow: inherit;
 	transition: 0;	
+	transition: all 0.2s;
 }
 
 /*------------*/
@@ -148,7 +150,9 @@ tooltip {
 	border: 4px solid @main-color; 
 	border-radius: 0px;
 	font-size: 17px;
+	transition: all 0.5s;
 }
-#custom-power:hover {
+*:hover > #custom-power {
+	transition: all 0.2s;
 	background: @main-color;
 }

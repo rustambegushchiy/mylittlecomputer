@@ -32,8 +32,10 @@ hl.monitor({
 
 hl.on("hyprland.start", function () 
 	hl.exec_cmd("hyprlock &")
-	hl.exec_cmd("waybar & hyprpaper & hyprlauncher -d")
+	hl.exec_cmd("waybar")
+	hl.exec_cmd("hyprpaper & hyprlauncher -d")
 	hl.exec_cmd("eww daemon")
+	hl.exec_cmd("swaync")
 	hl.exec_cmd("wl-paste --watch .scripts/wl-paste-script.sh")
 end)
 

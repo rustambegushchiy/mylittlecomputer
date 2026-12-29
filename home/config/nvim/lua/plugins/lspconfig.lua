@@ -14,6 +14,8 @@ return {
 			}
 			-- Enable lsp
 			vim.lsp.enable("clangd")
+			vim.lsp.enable("html")
+			vim.lsp.enable("cssls")
 		end
 	}
 }

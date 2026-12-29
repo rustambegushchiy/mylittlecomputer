@@ -22,10 +22,10 @@ hl.config({
     },
 	decoration = {
 		rounding = 0,
-		rounding_power = 0,
+		rounding_power = 1,
 		active_opacity = 1.0,
 		inactive_opacity = 1.0,
-		shadow = { enabled = false, range = 0, render_power = 0, color = 0xff000000 },
+		shadow = { enabled = false, range = 0, render_power = 1, color = 0xff000000 },
         blur = { enabled = true, size = 1, passes = 1, vibrancy = 0.1696 }
 	},
     animations = { enabled = true },
